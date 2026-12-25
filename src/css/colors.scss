@@ -1,0 +1,33 @@
+:root {
+  --q-dark-page: #101521;
+  --q-dark: #141925;
+  --q-light: #ffffff;
+}
+
+body.body--dark {
+  --page-color-bg: var(--q-dark-page);
+  --page-color-text: #e8edf4;
+}
+
+body.body--light {
+  --page-color-bg: #f0f3f7;
+  --page-color-text: #03111f;
+}
+
+body.body--light,
+body.body--dark {
+  background-color: var(--page-color-bg);
+  color: var(--page-color-text);
+}
+
+.bg-page {
+  background-color: var(--page-color-bg);
+}
+
+.bg-light {
+  background-color: var(--q-light);
+}
+
+.text-light {
+  color: var(--q-light);
+}

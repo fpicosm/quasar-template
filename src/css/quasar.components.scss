@@ -1,0 +1,11 @@
+.body--light {
+  --toolbar-color-bg: var(--q-light);
+}
+
+.body--dark {
+  --toolbar-color-bg: var(--q-dark);
+}
+
+.q-layout__section--marginal {
+  background-color: var(--toolbar-color-bg);
+}
